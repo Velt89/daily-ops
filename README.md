@@ -24,9 +24,9 @@ One repo, five folders, five Vercel projects (each rooted at its folder).
 |---|---|---|---|---|
 | `front/` | https://daily-ops-front.vercel.app | Ops Chief (`ops_chief`) | Calls the four watchers, returns the briefing | **Built** |
 | `watch-mints/` | https://daily-ops-watch-mints.vercel.app | Mint Watcher | Verified free-mint lanes, read live from BNB Chain | **Built** |
-| `watch-unlocks/` | https://daily-ops-watch-unlocks.vercel.app | Unlock Watcher | Tokens going locked → unlocked and tradable | Scaffold |
-| `watch-deadlines/` | https://daily-ops-watch-deadlines.vercel.app | Deadline Watcher | Deadlines landing today and this week | Scaffold |
-| `watch-security/` | https://daily-ops-watch-security.vercel.app | Security Watcher | Newly flagged drainers to never connect to | Scaffold |
+| `watch-unlocks/` | https://daily-ops-watch-unlocks.vercel.app | Unlock Watcher | Tokens going locked → unlocked and tradable | **Built** |
+| `watch-deadlines/` | https://daily-ops-watch-deadlines.vercel.app | Deadline Watcher | Deadlines landing today and this week | **Built** |
+| `watch-security/` | https://daily-ops-watch-security.vercel.app | Security Watcher | Newly flagged drainers to never connect to | **Built** |
 
 Each site is a complete agentified site: `agent-manifest.json`, a network authored
 in HOCON and built to `<network>.network.json`, a copy of the browser runtime, a

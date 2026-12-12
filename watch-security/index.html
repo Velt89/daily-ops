@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Daily Ops Security Watcher: newly flagged drainer and phishing sites to never connect to, from a curated blocklist. Domains are defanged plain text, never links.">
+    <title>Security Watcher — Daily Ops</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="brand">Security Watcher</p>
+      <p class="tagline">A Daily Ops watcher · flagged drainers, never connect</p>
+    </header>
+    <main>
+      <section aria-labelledby="flagged-heading">
+        <h1 id="flagged-heading">Flagged drainers to avoid</h1>
+        <p>Every domain below was flagged as a drainer or phishing page in the daily watches. Domains are defanged with [.] and shown as plain text on purpose — never visit them, never connect a wallet, never sign anything there. Absence from this list does not make a site safe.</p>
+        <p id="flagged-stamp" class="stamp">Reading the blocklist…</p>
+        <div id="flagged" class="lanes">
+          <p>Loading flagged sites…</p>
+        </div>
+        <p>Part of <a href="https://daily-ops-front.vercel.app/">Daily Ops</a> — ask the Ops Chief "what needs me today?" and it calls this watcher along with the other three.</p>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Security Watcher</h2>
+        <p>Ask which drainers were flagged this week. The assistant reads the same blocklist shown above.</p>
+        <p class="assistant-note">Your messages go to the LLM provider you choose in the settings below. This watcher only reads its curated blocklist; nothing here can connect or sign.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>Daily Ops · Security Watcher · report-only, always</footer>
+  </body>
+</html>

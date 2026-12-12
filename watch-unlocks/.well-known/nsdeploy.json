@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "unlock_watcher",
+        "unlock_watcher_assistant"
+      ],
+      "front_man": "unlock_watcher_assistant",
+      "network": "unlock_watcher",
+      "url": "unlock_watcher"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}

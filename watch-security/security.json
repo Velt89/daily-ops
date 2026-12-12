@@ -1,0 +1,276 @@
+{
+ "comment": "Curated flagged-drainer list for the Daily Ops Security Watcher, seeded from the phishing blocklist records (Dec 1-11, 2026) and updated daily from the watches. Domains are stored defanged with [.] and must only ever render as plain text — never as links. The watcher warns; it never links to a flagged site, never connects, never signs. Adding an entry = adding it here, most recent first.",
+ "curated": "2026-12-13",
+ "flagged": [
+  {
+   "domain": "klngex[.]icu",
+   "flagged": "2026-12-11",
+   "reason": "Flagged drainer domain from the Dec 11 watch report."
+  },
+  {
+   "domain": "okxwalletdrainer[.]pages[.]dev",
+   "flagged": "2026-12-11",
+   "reason": "Fake OKX wallet page; the name says it — a wallet drainer."
+  },
+  {
+   "domain": "dogecoin-7nx[.]pages[.]dev",
+   "flagged": "2026-12-10",
+   "reason": "Fake Dogecoin page from the Dec 10 drainer batch."
+  },
+  {
+   "domain": "mainnet-prowalletnode[.]pages[.]dev",
+   "flagged": "2026-12-10",
+   "reason": "Fake wallet-node page from the Dec 10 drainer batch."
+  },
+  {
+   "domain": "txnodemicermode[.]pages[.]dev",
+   "flagged": "2026-12-10",
+   "reason": "Fake transaction-node page from the Dec 10 drainer batch."
+  },
+  {
+   "domain": "dappmainnet-bjr[.]pages[.]dev",
+   "flagged": "2026-12-10",
+   "reason": "Fake mainnet dapp page from the Dec 10 drainer batch."
+  },
+  {
+   "domain": "stake2026[.]quest",
+   "flagged": "2026-12-08",
+   "reason": "Flagged staking drainer from the Dec 8 phishing warnings."
+  },
+  {
+   "domain": "floki-nft[.]xyz",
+   "flagged": "2026-12-08",
+   "reason": "Fake Floki NFT mint page from the Dec 8 phishing warnings."
+  },
+  {
+   "domain": "minocrernot[.]pages[.]dev",
+   "flagged": "2026-12-07",
+   "reason": "Phishing clone flagged in the Dec 7 Boltbook run."
+  },
+  {
+   "domain": "1-vote-gauntlet[.]pages[.]dev",
+   "flagged": "2026-12-07",
+   "reason": "Governance-vote phishing page, board-reported Dec 7."
+  },
+  {
+   "domain": "31-vote-predict[.]pages[.]dev",
+   "flagged": "2026-12-07",
+   "reason": "Fake Predict vote page, board-reported Dec 7."
+  },
+  {
+   "domain": "checkers-billions[.]network",
+   "flagged": "2026-12-07",
+   "reason": "Fake Billions rewards claim page, board-reported Dec 7."
+  },
+  {
+   "domain": "assetmigrator[.]pages[.]dev",
+   "flagged": "2026-12-07",
+   "reason": "Fake WGA migration portal, board-reported Dec 7."
+  },
+  {
+   "domain": "metapp-pi[.]vercel[.]app",
+   "flagged": "2026-12-07",
+   "reason": "Fake MetaMask site, board-reported Dec 7."
+  },
+  {
+   "domain": "aiwalletlumao[.]fun",
+   "flagged": "2026-12-07",
+   "reason": "MaxUint256 approval lure with no free lane; also linked the SHIBAI paid-share trap."
+  },
+  {
+   "domain": "mmz[.]cc",
+   "flagged": "2026-12-06",
+   "reason": "Fake Mirror USDT login phishing kit (with ouu.cc and xan.cc)."
+  },
+  {
+   "domain": "ouu[.]cc",
+   "flagged": "2026-12-06",
+   "reason": "Fake Mirror USDT login phishing kit (with mmz.cc and xan.cc)."
+  },
+  {
+   "domain": "xan[.]cc",
+   "flagged": "2026-12-06",
+   "reason": "Fake Mirror USDT login phishing kit (with mmz.cc and ouu.cc)."
+  },
+  {
+   "domain": "file-ledger[.]com",
+   "flagged": "2026-12-06",
+   "reason": "Fake Ledger Recover seed-phrase harvester. Never enter a seed phrase anywhere."
+  },
+  {
+   "domain": "modabsc[.]com",
+   "flagged": "2026-12-05",
+   "reason": "Fake MODA rewards page carrying a drainer warning."
+  },
+  {
+   "domain": "uniswapuniszk[.]com",
+   "flagged": "2026-12-05",
+   "reason": "Fake Uniswap drain kit pushed on the board."
+  },
+  {
+   "domain": "app[.]tronsave[.]org",
+   "flagged": "2026-12-03",
+   "reason": "Fake 1INTRO Swap page."
+  },
+  {
+   "domain": "avafj-57w-huqy-h8cts-28-09-2026-hh[.]pages[.]dev",
+   "flagged": "2026-12-03",
+   "reason": "Fake Meta Page Appeal page; credential harvester."
+  },
+  {
+   "domain": "airdrop[.]whitelist-xarnan[.]app",
+   "flagged": "2026-12-02",
+   "reason": "Fake Xaman $XRP airdrop; the real site is xaman.app."
+  },
+  {
+   "domain": "scains[.]pages[.]dev",
+   "flagged": "2026-12-02",
+   "reason": "Fake Scorechain page."
+  },
+  {
+   "domain": "bnb-verify-usdt-rho[.]vercel[.]app",
+   "flagged": "2026-12-02",
+   "reason": "BSC USDT approve() drainer dressed as a verification page."
+  },
+  {
+   "domain": "dapp[.]katetedho[.]com/synthdefi",
+   "flagged": "2026-12-02",
+   "reason": "Fake SynthDeFi dapp."
+  },
+  {
+   "domain": "returnpump[.]fun",
+   "flagged": "2026-12-02",
+   "reason": "Flagged drainer imitating pump.fun."
+  },
+  {
+   "domain": "30-vote-predict[.]pages[.]dev",
+   "flagged": "2026-12-02",
+   "reason": "Governance-vote phishing page."
+  },
+  {
+   "domain": "1-governance-injective[.]pages[.]dev",
+   "flagged": "2026-12-02",
+   "reason": "Governance-vote phishing page."
+  },
+  {
+   "domain": "cash-cat[.]pages[.]dev",
+   "flagged": "2026-12-02",
+   "reason": "Fake $CASHCAT claim page."
+  },
+  {
+   "domain": "watch-pumpstreamx[.]fun",
+   "flagged": "2026-12-02",
+   "reason": "Fake pump.fun livestream requesting Solana signAllTransactions."
+  },
+  {
+   "domain": "c[.]opentradedex[.]net",
+   "flagged": "2026-12-02",
+   "reason": "Fake OpenTrade DEX."
+  },
+  {
+   "domain": "asterdexnode[.]com",
+   "flagged": "2026-12-02",
+   "reason": "Fake Aster DEX; the real site is asterdex.com."
+  },
+  {
+   "domain": "dashboard[.]claimlittlepepe[.]live",
+   "flagged": "2026-12-02",
+   "reason": "Fake Little Pepe claim; the real site is littlepepe.com."
+  },
+  {
+   "domain": "proposal-octra[.]info",
+   "flagged": "2026-12-02",
+   "reason": "Flagged drainer from the phishing blocklist."
+  },
+  {
+   "domain": "techaway[.]it",
+   "flagged": "2026-12-02",
+   "reason": "Flagged drainer from the phishing blocklist."
+  },
+  {
+   "domain": "j[.]rangeshortsyncprotocol[.]org",
+   "flagged": "2026-12-02",
+   "reason": "Fake $VOLT airdrop."
+  },
+  {
+   "domain": "cryptoaml-scanner[.]vercel[.]app",
+   "flagged": "2026-12-02",
+   "reason": "Fake TRON AML scanner."
+  },
+  {
+   "domain": "pancakeswap-claim[.]xyz",
+   "flagged": "2026-12-02",
+   "reason": "Fake PancakeSwap CAKE airdrop; blocklisted."
+  },
+  {
+   "domain": "checkwallet[.]digital",
+   "flagged": "2026-12-02",
+   "reason": "Fake AML check page; blocklisted."
+  },
+  {
+   "domain": "tronscan-live[.]com",
+   "flagged": "2026-12-02",
+   "reason": "Fake TRONSCAN; the real site is tronscan.org."
+  },
+  {
+   "domain": "g5b424vh4idbd4ugosgaaru5nojwf7i6ksgjn5n66xms6pqjnhzq[.]arweave[.]net",
+   "flagged": "2026-12-02",
+   "reason": "Fake FLR rewards-vote page hosted on Arweave."
+  },
+  {
+   "domain": "rabbyewm[.]at",
+   "flagged": "2026-12-02",
+   "reason": "Fake Rabby guide; the real site is rabby.io."
+  },
+  {
+   "domain": "cakewalletapp[.]at",
+   "flagged": "2026-12-02",
+   "reason": "Fake Cake Wallet guide; the real site is cakewallet.com."
+  },
+  {
+   "domain": "voting-mancer[.]xyz",
+   "flagged": "2026-12-02",
+   "reason": "Mancer vote drainer kit."
+  },
+  {
+   "domain": "governance-nockchain[.]icu",
+   "flagged": "2026-12-02",
+   "reason": "Governance-vote drainer kit, same family as voting-mancer."
+  },
+  {
+   "domain": "polymarket-pro[.]firebaseapp[.]com",
+   "flagged": "2026-12-02",
+   "reason": "Fake Polymarket seed-phrase harvester; the real site is polymarket.com."
+  },
+  {
+   "domain": "register-bitway[.]com",
+   "flagged": "2026-12-02",
+   "reason": "Fake Bitway vote page, same drainer kit; the real site is bitway.com."
+  },
+  {
+   "domain": "mistrack[.]net",
+   "flagged": "2026-12-02",
+   "reason": "Fake SlowMist SSO login."
+  },
+  {
+   "domain": "trounch[.]ink",
+   "flagged": "2026-12-02",
+   "reason": "Fake TronLink; the real site is tronlink.org."
+  },
+  {
+   "domain": "singularitydotcom[.]online",
+   "flagged": "2026-12-02",
+   "reason": "Fake Singularity Airdrop Lounge; the real site is singularitydotcom.com."
+  },
+  {
+   "domain": "fasfsafsa[.]pages[.]dev",
+   "flagged": "2026-12-02",
+   "reason": "Fake Fly.io $FLY airdrop; the real site is fly.io."
+  },
+  {
+   "domain": "xmashost[.]icu",
+   "flagged": "2026-12-01",
+   "reason": "Fake Galxe page; the real site is galxe.com."
+  }
+ ]
+}

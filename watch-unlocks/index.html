@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Daily Ops Unlock Watcher: tokens going from transfer-locked to unlocked and tradable on BNB Chain, probed live — lock state, balances and token state.">
+    <title>Unlock Watcher — Daily Ops</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="brand">Unlock Watcher</p>
+      <p class="tagline">A Daily Ops watcher · locked tokens, probed live</p>
+    </header>
+    <main>
+      <section aria-labelledby="tokens-heading">
+        <h1 id="tokens-heading">Watched locked tokens</h1>
+        <p>Each token below was claimed free and then transfer-locked. Lock state is probed live when this page loads: a simulated 1-unit transfer from the watched wallet — a revert means still locked, a pass means transfers move. Nothing is ever broadcast. Report-only: this site never sells for you.</p>
+        <p id="tokens-stamp" class="stamp">Reading live state…</p>
+        <div id="tokens" class="lanes">
+          <p>Loading tokens…</p>
+        </div>
+        <p>Part of <a href="https://daily-ops-front.vercel.app/">Daily Ops</a> — ask the Ops Chief "what needs me today?" and it calls this watcher along with the other three.</p>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Unlock Watcher</h2>
+        <p>Ask whether anything just unlocked. The assistant reads the same live state shown above.</p>
+        <p class="assistant-note">Your messages go to the LLM provider you choose in the settings below. This watcher only reads public chain state; nothing here can move funds.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>Daily Ops · Unlock Watcher · report-only, always</footer>
+  </body>
+</html>

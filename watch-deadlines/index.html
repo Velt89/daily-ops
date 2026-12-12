@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Daily Ops Deadline Watcher: hackathon and event deadlines landing today and this week, in WIB and UTC, from a curated verified list.">
+    <title>Deadline Watcher — Daily Ops</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="brand">Deadline Watcher</p>
+      <p class="tagline">A Daily Ops watcher · what lands today and this week</p>
+    </header>
+    <main>
+      <section aria-labelledby="deadlines-heading">
+        <h1 id="deadlines-heading">Deadlines on the board</h1>
+        <p>Each date below was verified against project records before it was listed, with the timezone kept in the entry. Due-today and this-week are computed from your current date in WIB (UTC+7). Report-only: this site never submits anything for you.</p>
+        <p id="deadlines-stamp" class="stamp">Reading the board…</p>
+        <div id="deadlines" class="lanes">
+          <p>Loading deadlines…</p>
+        </div>
+        <p>Part of <a href="https://daily-ops-front.vercel.app/">Daily Ops</a> — ask the Ops Chief "what needs me today?" and it calls this watcher along with the other three.</p>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Deadline Watcher</h2>
+        <p>Ask what lands today or this week. The assistant reads the same board shown above.</p>
+        <p class="assistant-note">Your messages go to the LLM provider you choose in the settings below. This watcher only reads its curated date list; nothing here can submit or sign.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>Daily Ops · Deadline Watcher · report-only, always</footer>
+  </body>
+</html>
