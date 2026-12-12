@@ -9,9 +9,9 @@ runtime copy, the bridge boilerplate and `vercel.json` only.
   Bribe the Keeper Dec 18, OpenGame freeze Dec 18, Pi Next Jan 5, Open Agentic Web
   Jan 11 (all WIB; keep the timezone in every entry).
 - **Network:** `deadline_watcher`, front agent `deadline_watcher_assistant`.
-- **Production URL:** https://daily-ops-deadlines.vercel.app/
+- **Production URL:** https://daily-ops-watch-deadlines.vercel.app/
 - **Shares with the Ops Chief:** exactly one read (its briefing), via
-  `bridge/bridge-actions.js` with `callerOrigins: ["https://daily-ops.vercel.app"]`.
+  `bridge/bridge-actions.js` with `callerOrigins: ["https://daily-ops-front.vercel.app"]`.
   No writes. Never share with `"*"`.
 
 Build it the way `../watch-mints/` was built: manifest, HOCON, site actions, bridge

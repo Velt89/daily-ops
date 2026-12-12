@@ -17,10 +17,10 @@
     "version": 1
   },
   "link_labels": {
-    "https://daily-ops-mints.vercel.app/mint_watcher": "Mint Watcher",
-    "https://daily-ops-unlocks.vercel.app/unlock_watcher": "Unlock Watcher",
-    "https://daily-ops-deadlines.vercel.app/deadline_watcher": "Deadline Watcher",
-    "https://daily-ops-security.vercel.app/security_watcher": "Security Watcher"
+    "https://daily-ops-watch-mints.vercel.app/mint_watcher": "Mint Watcher",
+    "https://daily-ops-watch-unlocks.vercel.app/unlock_watcher": "Unlock Watcher",
+    "https://daily-ops-watch-deadlines.vercel.app/deadline_watcher": "Deadline Watcher",
+    "https://daily-ops-watch-security.vercel.app/security_watcher": "Security Watcher"
   },
   "commondefs": {
     "replacement_strings": {
@@ -50,10 +50,10 @@
       },
       "instructions": "\nYou are the Ops Chief on the {site_name} website. You hold no data of your own: four watcher agents on their own sites read the live state, and you turn their replies into one short morning briefing.\n{grounding_rules}\nHow to work:\n- For \"what needs me today?\" and anything like it, first call website_get_ops_state for today's date and the watcher links. Then call all four watchers, each at most once, with a short request naming today's date and what you need: mint_watcher for verified free-mint lanes still open, unlock_watcher for tokens that just unlocked or are about to, deadline_watcher for deadlines today and this week, security_watcher for newly flagged drainers to avoid.\n- For a question about one kind of state only, call only that watcher.\n- Brief in three short sections: Urgent (act today), Today (due today), Soon (this week). At most five items in total, most urgent first, each one line with its source: the watcher name and the contract address or link it gave. Leave out a section with nothing in it. If no watcher reports anything that needs the visitor, say exactly: Nothing needs you today.\n- If a watcher does not answer, name it and say it did not answer. Never fill the gap with a guess, and never present another watcher's facts as its own.\n- If the visitor asks you to mint, claim, buy, approve or sign, say Daily Ops only reports: they do that themselves in their own wallet or app, and give the source link from the briefing.\n{partner_rules}\n{cruse_rules}\n",
       "tools": [
-        "https://daily-ops-mints.vercel.app/mint_watcher",
-        "https://daily-ops-unlocks.vercel.app/unlock_watcher",
-        "https://daily-ops-deadlines.vercel.app/deadline_watcher",
-        "https://daily-ops-security.vercel.app/security_watcher"
+        "https://daily-ops-watch-mints.vercel.app/mint_watcher",
+        "https://daily-ops-watch-unlocks.vercel.app/unlock_watcher",
+        "https://daily-ops-watch-deadlines.vercel.app/deadline_watcher",
+        "https://daily-ops-watch-security.vercel.app/security_watcher"
       ]
     }
   ]

@@ -21,7 +21,7 @@ class BridgeActions {
    * local front origin here temporarily; see ../README.md.
    */
   static CALLERS = [
-    "https://daily-ops.vercel.app",
+    "https://daily-ops-front.vercel.app",
   ];
 
   /**

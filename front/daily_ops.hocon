@@ -42,10 +42,10 @@
     # The name the consent card shows for each watcher network, keyed by the exact URL
     # in the Chief's "tools".
     "link_labels": {
-        "https://daily-ops-mints.vercel.app/mint_watcher": "Mint Watcher",
-        "https://daily-ops-unlocks.vercel.app/unlock_watcher": "Unlock Watcher",
-        "https://daily-ops-deadlines.vercel.app/deadline_watcher": "Deadline Watcher",
-        "https://daily-ops-security.vercel.app/security_watcher": "Security Watcher"
+        "https://daily-ops-watch-mints.vercel.app/mint_watcher": "Mint Watcher",
+        "https://daily-ops-watch-unlocks.vercel.app/unlock_watcher": "Unlock Watcher",
+        "https://daily-ops-watch-deadlines.vercel.app/deadline_watcher": "Deadline Watcher",
+        "https://daily-ops-watch-security.vercel.app/security_watcher": "Security Watcher"
     },
 
     "commondefs": {
@@ -121,10 +121,10 @@ How to work:
 """,
             # The watchers' exact network URLs, as in link_labels.
             "tools": [
-                "https://daily-ops-mints.vercel.app/mint_watcher",
-                "https://daily-ops-unlocks.vercel.app/unlock_watcher",
-                "https://daily-ops-deadlines.vercel.app/deadline_watcher",
-                "https://daily-ops-security.vercel.app/security_watcher"
+                "https://daily-ops-watch-mints.vercel.app/mint_watcher",
+                "https://daily-ops-watch-unlocks.vercel.app/unlock_watcher",
+                "https://daily-ops-watch-deadlines.vercel.app/deadline_watcher",
+                "https://daily-ops-watch-security.vercel.app/security_watcher"
             ]
         }
     ]

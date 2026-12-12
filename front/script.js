@@ -14,25 +14,25 @@ export class App {
     {
       name: "Mint Watcher",
       network: "mint_watcher",
-      url: "https://daily-ops-mints.vercel.app/",
+      url: "https://daily-ops-watch-mints.vercel.app/",
       reads: "Verified free-mint lanes still open, read live from BNB Chain: supply, remaining, gate.",
     },
     {
       name: "Unlock Watcher",
       network: "unlock_watcher",
-      url: "https://daily-ops-unlocks.vercel.app/",
+      url: "https://daily-ops-watch-unlocks.vercel.app/",
       reads: "Tokens going from locked to unlocked and tradable, read live from BNB Chain.",
     },
     {
       name: "Deadline Watcher",
       network: "deadline_watcher",
-      url: "https://daily-ops-deadlines.vercel.app/",
+      url: "https://daily-ops-watch-deadlines.vercel.app/",
       reads: "Hackathon and event deadlines landing today and this week.",
     },
     {
       name: "Security Watcher",
       network: "security_watcher",
-      url: "https://daily-ops-security.vercel.app/",
+      url: "https://daily-ops-watch-security.vercel.app/",
       reads: "Newly flagged drainers and phishing sites to never connect to.",
     },
   ];
