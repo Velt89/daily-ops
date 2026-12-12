@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Daily Ops Mint Watcher: verified free-mint lanes on BNB Chain, read live — supply, remaining, gate, free path and caveats.">
+    <title>Mint Watcher — Daily Ops</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="brand">Mint Watcher</p>
+      <p class="tagline">A Daily Ops watcher · verified free mints, read live</p>
+    </header>
+    <main>
+      <section aria-labelledby="lanes-heading">
+        <h1 id="lanes-heading">Verified free-mint lanes</h1>
+        <p>Each lane below was verified on-chain before it was listed: source checked, free path simulated at value 0, gate confirmed. Minted counts are read live from BNB Chain when this page loads. Report-only: this site never mints for you.</p>
+        <p id="lanes-stamp" class="stamp">Reading live state…</p>
+        <div id="lanes" class="lanes">
+          <p>Loading lanes…</p>
+        </div>
+        <p>Part of <a href="https://daily-ops.vercel.app/">Daily Ops</a> — ask the Ops Chief "what needs me today?" and it calls this watcher along with the other three.</p>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Mint Watcher</h2>
+        <p>Ask which free mints are still open. The assistant reads the same live state shown above.</p>
+        <p class="assistant-note">Your messages go to the LLM provider you choose in the settings below. This watcher only reads public chain state; nothing here can move funds.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>Daily Ops · Mint Watcher · report-only, always</footer>
+  </body>
+</html>

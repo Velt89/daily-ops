@@ -1,0 +1,110 @@
+/* Daily Ops front site. Plain, readable, product-like. The runtime styles its own
+   chat; this sheet covers the page around it. */
+
+:root {
+  --ink: #1a2420;
+  --muted: #55645c;
+  --accent: #14532d;
+  --accent-soft: #e7f2ea;
+  --line: #d7e0da;
+  --card: #ffffff;
+  --bg: #f7f9f7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
+}
+
+.site-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 1.25rem 1rem;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.tagline { margin: 0.25rem 0 0; opacity: 0.9; }
+
+main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1 { font-size: 1.9rem; margin: 0 0 0.75rem; }
+h2 { font-size: 1.25rem; }
+
+.watchers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.watcher-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.watcher-card h2 { margin: 0 0 0.5rem; font-size: 1.05rem; color: var(--accent); }
+.watcher-card p { margin: 0.25rem 0; }
+.watcher-card a { color: var(--accent); word-break: break-all; }
+
+.assistant {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-top: 2rem;
+}
+
+.assistant-note { color: var(--muted); font-size: 0.92rem; }
+
+#assistant-status { color: var(--muted); }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 1.5rem 1rem 2.5rem;
+  font-size: 0.92rem;
+}
+
+/* Mint Watcher lane cards. */
+.stamp { color: var(--muted); font-size: 0.92rem; }
+
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.lane-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.lane-card h3 { margin: 0 0 0.5rem; color: var(--accent); }
+.lane-card p { margin: 0.25rem 0; }
+.lane-counts { font-weight: 600; }
+.lane-contract {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8rem;
+  color: var(--muted);
+  word-break: break-all;
+}

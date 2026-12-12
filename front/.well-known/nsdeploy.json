@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "daily_ops",
+        "ops_chief"
+      ],
+      "front_man": "ops_chief",
+      "network": "daily_ops",
+      "url": "daily_ops"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}

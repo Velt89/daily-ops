@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "daily_ops"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

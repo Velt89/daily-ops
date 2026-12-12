@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Daily Ops: ask what needs you today. Four watcher agents on their own sites read free mints, token unlocks, deadlines and flagged drainers, and the Ops Chief returns one grounded briefing.">
+    <title>Daily Ops — what needs you today?</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="brand">Daily Ops</p>
+      <p class="tagline">One question. Four watchers. A briefing grounded in live reads.</p>
+    </header>
+    <main>
+      <section aria-labelledby="how-heading">
+        <h1 id="how-heading">What needs you today?</h1>
+        <p>Collectors open five tabs every morning: which free mints are still open, did anything unlock, what deadline lands today, which new drainer is going around. Daily Ops asks four watcher agents instead. Each watcher lives on its own site, reads its own live state, and answers for itself. The Ops Chief below holds no data at all — it calls the watchers and turns their replies into one short briefing: urgent, today, soon.</p>
+        <p>Report-only, always. Daily Ops never mints, claims, approves or signs. It prepares the briefing; you act in your own wallet or app.</p>
+        <div class="watchers">
+          <article class="watcher-card">
+            <h2>Mint Watcher</h2>
+            <p>Verified free-mint lanes still open, read live from BNB Chain: supply, remaining, gate.</p>
+            <p><a href="https://daily-ops-mints.vercel.app/">daily-ops-mints.vercel.app</a></p>
+          </article>
+          <article class="watcher-card">
+            <h2>Unlock Watcher</h2>
+            <p>Tokens going from locked to unlocked and tradable, read live from BNB Chain.</p>
+            <p><a href="https://daily-ops-unlocks.vercel.app/">daily-ops-unlocks.vercel.app</a></p>
+          </article>
+          <article class="watcher-card">
+            <h2>Deadline Watcher</h2>
+            <p>Hackathon and event deadlines landing today and this week.</p>
+            <p><a href="https://daily-ops-deadlines.vercel.app/">daily-ops-deadlines.vercel.app</a></p>
+          </article>
+          <article class="watcher-card">
+            <h2>Security Watcher</h2>
+            <p>Newly flagged drainers and phishing sites to never connect to.</p>
+            <p><a href="https://daily-ops-security.vercel.app/">daily-ops-security.vercel.app</a></p>
+          </article>
+        </div>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the Ops Chief</h2>
+        <p>Ask "what needs me today?" and approve the four watcher cards. Each watcher runs in your browser, on the model you choose below — Otari by default, no key to paste.</p>
+        <p class="assistant-note">Your messages go to the LLM provider you choose in the settings below. Watchers only ever read public state; nothing here can move funds.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>Daily Ops · an open agentic website · five sites, five agents, one question</footer>
+  </body>
+</html>

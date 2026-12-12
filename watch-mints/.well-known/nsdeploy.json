@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "mint_watcher",
+        "mint_watcher_assistant"
+      ],
+      "front_man": "mint_watcher_assistant",
+      "network": "mint_watcher",
+      "url": "mint_watcher"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}
